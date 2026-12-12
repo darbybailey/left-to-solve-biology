@@ -1,0 +1,3 @@
+PASS equal forward and reverse representative word files, 5349494 rows
+85ef5993560b1c2011fdec7c35506ff5e1e7dfd338bd583862d3c3c2175dde06  large.sorted
+85ef5993560b1c2011fdec7c35506ff5e1e7dfd338bd583862d3c3c2175dde06  back.sorted

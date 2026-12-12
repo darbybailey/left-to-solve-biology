@@ -1,0 +1,319 @@
+{
+  "moves": 52440786,
+  "paths": [
+    {
+      "block": 3,
+      "classes": 4027,
+      "cuts_sha256": "39c2f33e19b425fe229e6f669d13d500d0240ac6850bd87f97dc47a8e4fa7279",
+      "lengths": {
+        "10": 3880,
+        "9": 147
+      },
+      "moves": 40123,
+      "sorted_words_sha256": "80394f8790fdff594b4a70678a91bb7dc5f2e20d93a68c382070f32fce61b4b9"
+    },
+    {
+      "block": 4,
+      "classes": 4849,
+      "cuts_sha256": "d7f60ea523b59bf5de2bf7c4435429af11e59bd8a27a744b529b0a8c7406d4c6",
+      "lengths": {
+        "10": 4352,
+        "8": 1,
+        "9": 496
+      },
+      "moves": 47992,
+      "sorted_words_sha256": "e46eb365d2061a7a6e052f1be30a851254c1750e32f94129a27dcebdfc9f2748"
+    },
+    {
+      "block": 5,
+      "classes": 40155,
+      "cuts_sha256": "f7bdba84221e18c10e1e09693bdccd2e0e90df4c34a3ea3c104d6d06e088e120",
+      "lengths": {
+        "10": 34503,
+        "8": 21,
+        "9": 5631
+      },
+      "moves": 395877,
+      "sorted_words_sha256": "eb768cee70e4eed0709c57a3baf945859e236e45fa2dde42f1861266a3540385"
+    },
+    {
+      "block": 6,
+      "classes": 87420,
+      "cuts_sha256": "eb4a9a75fe4567a02598ff6b35315487bd6fc7e3c2d691f10fb3dda728998b58",
+      "lengths": {
+        "10": 72958,
+        "8": 42,
+        "9": 14420
+      },
+      "moves": 859696,
+      "sorted_words_sha256": "85ded5548a1c5e274855849abba9072e1b3cfe7c494edfdeff129b86c2b5b575"
+    },
+    {
+      "block": 7,
+      "classes": 151424,
+      "cuts_sha256": "6ce2470af9cd3386210489bda2633db3895eb2e880db33b7e7c52f55ce50844e",
+      "lengths": {
+        "10": 122833,
+        "8": 53,
+        "9": 28538
+      },
+      "moves": 1485596,
+      "sorted_words_sha256": "893cabbc6bba7deffaf1e0cc84007335aca05253e60f622e14c825373f12f2e0"
+    },
+    {
+      "block": 8,
+      "classes": 239207,
+      "cuts_sha256": "acade5e2f738b53e1eececb27d92a3d0d46c6734df607eb7ffb3e28b688e5aca",
+      "lengths": {
+        "10": 189668,
+        "8": 79,
+        "9": 49460
+      },
+      "moves": 2342452,
+      "sorted_words_sha256": "0a396aa4cae36145212dd4bb52d986625929dda2c87fbde64593a20b7840d3c9"
+    },
+    {
+      "block": 9,
+      "classes": 330598,
+      "cuts_sha256": "83253b40524b40f923085deb6770f745f4ea34801434850ef26ddb82537dd8ec",
+      "lengths": {
+        "10": 259049,
+        "8": 124,
+        "9": 71425
+      },
+      "moves": 3234307,
+      "sorted_words_sha256": "54330c58d874a9c396a6bfe5ed467e416e3d2e2e71e06a2e02dce9af8319232c"
+    },
+    {
+      "block": 10,
+      "classes": 402097,
+      "cuts_sha256": "598ff7e6f6b131fc68817085da382f2f52e075cf69b1bba15765510e0713fbb4",
+      "lengths": {
+        "10": 311404,
+        "8": 146,
+        "9": 90547
+      },
+      "moves": 3930131,
+      "sorted_words_sha256": "a5fdfbfd48e9353473ebed0ac493c40a394c02989133edcf33ff67e6ae25d2ed"
+    },
+    {
+      "block": 11,
+      "classes": 450448,
+      "cuts_sha256": "d5cc6a68bfbdbe59d9cc2621afd71c24f2f90ac4bd12d953da2537aa35c011e9",
+      "lengths": {
+        "10": 345393,
+        "8": 148,
+        "9": 104907
+      },
+      "moves": 4399277,
+      "sorted_words_sha256": "a7c74400c294ce6943ed37f13c17055007a79757fca95f8c808c8d209870468c"
+    },
+    {
+      "block": 12,
+      "classes": 525491,
+      "cuts_sha256": "b1b8cbfab4a3c44d98c6ec4637e46aefe9e5a2c3b1fedd7eda5af413e5e3a0ff",
+      "lengths": {
+        "10": 400260,
+        "8": 212,
+        "9": 125019
+      },
+      "moves": 5129467,
+      "sorted_words_sha256": "89d8dd4655e8adf8f829f2bdfe30a00349618423f06bed5acaff2d9b5763aa8d"
+    },
+    {
+      "block": 13,
+      "classes": 548595,
+      "cuts_sha256": "7e817c1e59750c4d4c42f3d06d51fe816b990a586634c8c4c4ae6106cafa8409",
+      "lengths": {
+        "10": 410448,
+        "8": 206,
+        "9": 137941
+      },
+      "moves": 5347597,
+      "sorted_words_sha256": "8e1f0b9934d48ea143bfbea3b3de789a601a964c915ba4965722ab343c72835a"
+    },
+    {
+      "block": 14,
+      "classes": 373059,
+      "cuts_sha256": "407bbbd6b07dce00e15ec8e440b8679ecb4b9d6d94c07bacaf29970649ee20ab",
+      "lengths": {
+        "10": 281786,
+        "8": 73,
+        "9": 91200
+      },
+      "moves": 3639244,
+      "sorted_words_sha256": "6e89644056ac8eb719db349d6056e4de1f768704af1c4b6ccff00be59511e8e6"
+    },
+    {
+      "block": 15,
+      "classes": 61228,
+      "cuts_sha256": "75b5da1a33f50c778ed7d45be11259025d0b56780f38c812acde34b0e0237247",
+      "lengths": {
+        "10": 51391,
+        "9": 9837
+      },
+      "moves": 602443,
+      "sorted_words_sha256": "1ad6f5d61b869c11e376bfcee1bef467cf9c998d16e64041c765aeddf3701d2d"
+    },
+    {
+      "block": 16,
+      "classes": 2130896,
+      "cuts_sha256": "d0a645bd55bc40779f184816dbeeb15f0bb608a1c4cca455719fd67ec2e49149",
+      "lengths": {
+        "10": 1808848,
+        "8": 328,
+        "9": 321720
+      },
+      "moves": 20986584,
+      "sorted_words_sha256": "94fb4dbd4ad7455eeaf3c95fd7f96b36c06e47f1d139be311eb87ed3b2c6d4b6"
+    }
+  ],
+  "per_root": [
+    [
+      19,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      19,
+      2,
+      1,
+      4521306,
+      1822742,
+      0
+    ],
+    [
+      19,
+      2,
+      2,
+      2205230,
+      649800,
+      0
+    ],
+    [
+      19,
+      2,
+      3,
+      2304386,
+      646761,
+      4027
+    ],
+    [
+      19,
+      2,
+      4,
+      4171418,
+      1623816,
+      4849
+    ],
+    [
+      19,
+      2,
+      5,
+      5371186,
+      2130019,
+      40155
+    ],
+    [
+      19,
+      2,
+      6,
+      6609903,
+      2690593,
+      87420
+    ],
+    [
+      19,
+      2,
+      7,
+      8299573,
+      3504525,
+      151424
+    ],
+    [
+      19,
+      2,
+      8,
+      10301545,
+      4448915,
+      239207
+    ],
+    [
+      19,
+      2,
+      9,
+      12413185,
+      5493267,
+      330598
+    ],
+    [
+      19,
+      2,
+      10,
+      14348652,
+      6432031,
+      402097
+    ],
+    [
+      19,
+      2,
+      11,
+      16062205,
+      7228590,
+      450448
+    ],
+    [
+      19,
+      2,
+      12,
+      18831454,
+      8817787,
+      525491
+    ],
+    [
+      19,
+      2,
+      13,
+      22249978,
+      10594167,
+      548595
+    ],
+    [
+      19,
+      2,
+      14,
+      20003613,
+      8724329,
+      373059
+    ],
+    [
+      19,
+      2,
+      15,
+      16511171,
+      6728267,
+      61228
+    ],
+    [
+      19,
+      2,
+      16,
+      53408236,
+      26276211,
+      2130896
+    ]
+  ],
+  "supplied_lengths": {
+    "10": 4296773,
+    "8": 1433,
+    "9": 1051288
+  },
+  "totals": [
+    217613041,
+    97811820,
+    5349494
+  ]
+}

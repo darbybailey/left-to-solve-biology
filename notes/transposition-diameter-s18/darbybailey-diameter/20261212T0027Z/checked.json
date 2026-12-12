@@ -1,0 +1,36 @@
+{
+  "all_labelled_in_orbits": 2924917,
+  "certificate_sha256": "8c9863568da4c432d3817994f182a20956527019424384c94f015d682f2c22e8",
+  "classes": 39136,
+  "directions": {
+    "0": 33849,
+    "1": 5287
+  },
+  "gap_classes": 21,
+  "marked_stages": [
+    298201621,
+    124437770,
+    2893916,
+    162980
+  ],
+  "moves": 387873,
+  "orbit_sizes": {
+    "19": 37,
+    "38": 1245,
+    "76": 37854
+  },
+  "raw_words": 162980,
+  "sorted_raw_sha256": "fc808a889d8957e1dba08669ae322e7c1b437829d967187d6ef4b3d47a935aa0",
+  "supplied_lengths": {
+    "8": 8,
+    "9": 3471,
+    "10": 35657
+  },
+  "weighted_stages": [
+    6454716005,
+    2689813660,
+    58241194,
+    3190404
+  ],
+  "weights": 665
+}
